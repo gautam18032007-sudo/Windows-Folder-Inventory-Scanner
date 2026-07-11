@@ -1,0 +1,2 @@
+# No third-party packages are required.
+# The script only uses Python's standard library (os, csv, argparse, logging, pathlib).

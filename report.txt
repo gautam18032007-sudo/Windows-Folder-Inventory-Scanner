@@ -1,0 +1,12 @@
+=== FOLDER INVENTORY SCANNER REPORT ===
+Target          : C:/Users/pc/Desktop/ai detect/uploads
+Folders Scanned : 1
+Files Scanned   : 0
+Files Matched   : 0
+Total Size      : 0.00 MB
+
+--- Folders Scanned and Their Sizes ---
+  (No folders found)
+
+--- Files Scanned, Their Sizes and Folders ---
+  (No files matched)
