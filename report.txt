@@ -1,12 +1,29 @@
 === FOLDER INVENTORY SCANNER REPORT ===
-Target          : C:/Users/pc/Desktop/ai detect/uploads
+Target          : C:/Users/pc/Downloads/lor.zip
 Folders Scanned : 1
-Files Scanned   : 0
-Files Matched   : 0
-Total Size      : 0.00 MB
+Files Scanned   : 18
+Files Matched   : 18
+Total Size      : 0.01 MB
 
 --- Folders Scanned and Their Sizes ---
-  (No folders found)
+- lor                            : 18 file(s), 0.06 MB
 
 --- Files Scanned, Their Sizes and Folders ---
-  (No files matched)
+1. 01_PROJECT_OVERVIEW.md (0.00 MB) - in folder: lor
+2. 02_BUSINESS_REQUIREMENTS.md (0.00 MB) - in folder: lor
+3. 03_COMPLETE_WORKFLOW.md (0.00 MB) - in folder: lor
+4. 04_GOOGLE_SHEET_MAPPING.md (0.00 MB) - in folder: lor
+5. 05_AI_GENERATION_ENGINE.md (0.00 MB) - in folder: lor
+6. 06_LOR_CONTENT_RULES.md (0.00 MB) - in folder: lor
+7. 07_MANUAL_EDIT_FLOW.md (0.00 MB) - in folder: lor
+8. 08_TEMPLATE_ENGINE.md (0.00 MB) - in folder: lor
+9. 09_DOCX_PDF_GENERATION.md (0.00 MB) - in folder: lor
+10. 10_HISTORY_ARCHITECTURE.md (0.00 MB) - in folder: lor
+11. 11_DASHBOARD_INTEGRATION.md (0.00 MB) - in folder: lor
+12. 12_API_CONTRACTS.md (0.00 MB) - in folder: lor
+13. 13_FOLDER_STRUCTURE.md (0.00 MB) - in folder: lor
+14. 14_SECURITY_RULES.md (0.00 MB) - in folder: lor
+15. 15_EDGE_CASES.md (0.00 MB) - in folder: lor
+16. 16_IMPLEMENTATION_GUIDE.md (0.00 MB) - in folder: lor
+17. 17_AI_AGENT_RULES.md (0.00 MB) - in folder: lor
+18. 18_ROOKIE_DEVELOPER_GUIDE.md (0.01 MB) - in folder: lor
